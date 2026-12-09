@@ -167,6 +167,12 @@ GPL-2.0 License
 
 AllegroMoltoV - https://www.allegromoltov.jp
 
+## Acknowledgements / 謝辞
+
+本プラグインは、iopred さんの [Chat v2.0 Style Generator](https://chatv2.septapus.com/) と、とととさんの [Chat v2.0 Style Generator 日本語版](https://css4obs.pyoko.xyz/) に着想を得ています。設定の項目の構成は Chat v2.0 Style Generator を参考にしました。配信者が CSS を書かずにコメント欄を整えられるツールを、長く公開してくださっていることに感謝します。
+
+Thanks to iopred, the author of [Chat v2.0 Style Generator](https://chatv2.septapus.com/), and ととと, the author of its [Japanese version](https://css4obs.pyoko.xyz/). This plugin was inspired by both tools, and the structure of its settings follows Chat v2.0 Style Generator.
+
 ## Changelog / 更新情報
 
 ### v1.0.2
