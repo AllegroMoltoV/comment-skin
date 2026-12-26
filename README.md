@@ -1,5 +1,7 @@
 # コメント欄の着せ替え / Comment Skin
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/comment-skin)
+
 OBS Studio のブラウザーソースに表示した YouTube と Twitch のチャットの見た目を、ドックの設定から変えるプラグインです。CSS を書かずに、文字の大きさや色、背景、アイコン、アニメーションを配信画面に合わせられます。
 
 A plugin for OBS Studio that restyles the YouTube and Twitch chat shown in a browser source from a dock, without writing CSS.
@@ -191,3 +193,15 @@ Thanks to iopred, the author of [Chat v2.0 Style Generator](https://chatv2.septa
 ### v0.1.0
 
 - 最初の公開版です。YouTube と Twitch のチャットに対応しました。
+
+## 配布ファイルの確認
+
+ダウンロードしたファイルのSHA-256を計算し、GitHub Releasesの同じ版、同じファイル名に表示される値と照合してください。値が一致したファイルだけを使います。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/comment-skin).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
